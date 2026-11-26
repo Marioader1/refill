@@ -1,0 +1,63 @@
+{
+  "id": "./",
+  "name": "Refill — Hydration Reminder",
+  "short_name": "Refill",
+  "description": "Age-tailored daily water & beverage hydration reminder app across iPhone, iPad, Android, foldables, tablets, and web.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#eefbfb",
+  "theme_color": "#17b2b5",
+  "categories": ["health", "fitness", "lifestyle"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "+250 ml Water",
+      "short_name": "+250 ml",
+      "description": "Instantly log a 250 ml glass of water",
+      "url": "./?quicklog=250",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "+500 ml Bottle",
+      "short_name": "+500 ml",
+      "description": "Instantly log a 500 ml water bottle",
+      "url": "./?quicklog=500",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Smart Reminders",
+      "short_name": "Reminders",
+      "description": "Open Refill reminder schedule & push settings",
+      "url": "./?tab=reminders",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}
